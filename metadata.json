@@ -1,0 +1,5 @@
+{
+  "name": "RosterMatrix Pro",
+  "description": "Professional Excel-to-Matrix converter for staff rostering. Transforms raw shift data into organized, monthly schedule grids with AM/PM shift tracking.",
+  "requestFramePermissions": []
+}
